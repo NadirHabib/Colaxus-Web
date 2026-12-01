@@ -85,7 +85,7 @@ export const blogPosts: BlogPost[] = [
       {
         heading: "How Transparent Per-Seat Remote Staffing Changes the Math",
         paragraphs: [
-          "With Colaxus's all-inclusive per-seat model starting at $499–$599/seat/month for agency management plus vetted talent compensation, businesses routinely save 60%–70% compared to domestic equivalents—without sacrificing English fluency, time-zone overlap, or output quality."
+          "With Colaxus's all-inclusive per-seat model starting at $1,299–$1,499/seat/month for agency management plus vetted talent compensation, businesses routinely save 60%–70% compared to domestic equivalents—without sacrificing English fluency, time-zone overlap, or output quality."
         ]
       }
     ]

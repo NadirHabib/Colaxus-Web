@@ -13,7 +13,7 @@ const tiers = [
   {
     name: "Starter",
     tagline: "Perfect for solopreneurs & small teams",
-    price: 599,
+    price: 1499,
     unit: "/ seat / month",
     highlight: false,
     features: [
@@ -31,7 +31,7 @@ const tiers = [
   {
     name: "Growth",
     tagline: "Best for scaling SMBs & agencies",
-    price: 499,
+    price: 1299,
     unit: "/ seat / month",
     highlight: true,
     badge: "Most Popular",

@@ -42,21 +42,12 @@ export const metadata: Metadata = {
     title: "Colaxus | Remote Staffing Agency for US & Canadian Businesses",
     description:
       "Scale your team with world-class remote talent. Colaxus handles sourcing, vetting, and onboarding — so you can focus on growth.",
-    images: [
-      {
-        url: "/og-image.png",
-        width: 1200,
-        height: 630,
-        alt: "Colaxus Remote Staffing Agency",
-      },
-    ],
   },
   twitter: {
     card: "summary_large_image",
     title: "Colaxus | Remote Staffing Agency",
     description:
       "Top-tier remote talent for US & Canadian businesses. Scale fast with Colaxus.",
-    images: ["/og-image.png"],
     creator: "@colaxus",
   },
   robots: {
@@ -104,7 +95,7 @@ export default function RootLayout({
               "@type": "Organization",
               name: "Colaxus",
               url: "https://colaxus.com",
-              logo: "https://colaxus.com/logo.png",
+              logo: "https://colaxus.com/logo.svg",
               description:
                 "Colaxus is a remote staffing agency connecting US and Canadian businesses with top global talent.",
               address: {
